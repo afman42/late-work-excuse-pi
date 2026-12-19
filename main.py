@@ -1,3 +1,5 @@
+"""Write the one-line late-work excuse entry to entry.txt."""
+
 import os
 
 ENTRY_TEXT = "Sorry I'm late: the elevator recognized me, remembered yesterday's small talk, and took the scenic route to avoid a sequel."
