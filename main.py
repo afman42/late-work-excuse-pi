@@ -6,10 +6,12 @@ ENTRY_TEXT = "Sorry I'm late: the elevator recognized me, remembered yesterday's
 
 
 def write_entry(text, out_dir):
-    """Write entry.txt (UTF-8, no trailing newline) into out_dir."""
+    """Write text to entry.txt in out_dir (UTF-8, no trailing newline)."""
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8", newline="") as f:
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(text)
+    return path
 
 
 if __name__ == "__main__":
